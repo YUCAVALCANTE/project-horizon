@@ -1,0 +1,8 @@
+# Política candidata de validade de evidências (EFE). Calibrada na v0.2/v0.4.
+estado_obsoleto_apos_dias:
+  barreira_temporaria: 30
+  superficie: 730
+  rampa: 1825
+  escada: 3650
+conflito: manter_e_sinalizar   # nunca descartar automaticamente
+relato_colaborativo: exige_validacao   # nunca sobrescreve atributo confirmado em silêncio

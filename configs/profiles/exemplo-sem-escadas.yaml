@@ -1,0 +1,13 @@
+# Perfil de exemplo. Declarado pelo usuário, sem diagnóstico; armazenado localmente por padrão.
+profile_id: exemplo-sem-escadas
+version: 1
+restricoes_duras:
+  escadas: proibido
+  inclinacao_longitudinal_max_pct: 8
+pesos:            # unidades equivalentes de metros; documentados e ajustáveis
+  barreira: 200
+  desconhecido: 50
+  esforco_inclinacao: 30
+preferencias:
+  travessias_documentadas: true
+  evidencia_recente: true

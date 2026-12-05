@@ -1,0 +1,8 @@
+# Fonte de rótulos de barreiras do MVP. Preenchido na v0.1.
+fonte: project_sidewalk_sao_paulo
+base_url: https://sidewalk-sao-paulo.cs.washington.edu/v3/api
+endpoints: [rawLabels, labelClusters, streets, validations]
+licenca: a verificar na v0.1 (S01)
+manifesto: [url, versao, data_coleta, sha256, cobertura_espacial, esquema, licenca, restricoes, responsavel]
+crs_origem: EPSG:4326
+crs_metrico: EPSG:31983   # SIRGAS 2000 / UTM 23S, após verificar a geometria

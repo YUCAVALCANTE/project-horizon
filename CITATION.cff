@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Se usar este trabalho, por favor cite-o assim."
+title: "Horizon: Adaptive Urban Accessibility Intelligence Engine"
+authors:
+  - family-names: Cavalcante
+    given-names: Yury
+version: 0.0.1
+date-released: 2026-12-05
+license: Apache-2.0
+repository-code: "https://github.com/YUCAVALCANTE/project-horizon"
+url: "https://yucavalcante.com/project-horizon/"
+keywords: [accessibility, pedestrian routing, multi-objective routing, uncertainty, geospatial data, OpenStreetMap, Project Sidewalk]
