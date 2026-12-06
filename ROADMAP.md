@@ -1,25 +1,25 @@
 # Roadmap
 
-Plano de desenvolvimento individual em tempo parcial, de **janeiro a dezembro de 2029**, depois do Project Daedalus (2027) e do
-Project Veritas (2028), com colaboração de especialistas e usuários na fase de validação. Os prazos são estimativas, não
+Plano de desenvolvimento individual em tempo parcial, de **janeiro a junho de 2028**, depois do Project Daedalus (jan–jun 2027) e do
+Project Veritas (jul–dez 2027), com colaboração de especialistas e usuários na fase de validação. Os prazos são estimativas, não
 promessa: dependem de dados, permissões, apoio de campo e dos primeiros resultados. **A decisão de continuar um módulo depende
 do critério de aceite, não do prazo.**
 
 | Mês do projeto (proposta) | Calendário | Entrega |
 |---|---|---|
-| M1–M2 | jan – fev 2029 | Pesquisa, licenças, aquisição e perfilamento |
-| M3–M4 | mar – abr 2029 | Grafo e associação espacial auditada |
-| M5–M6 | mai – jun 2029 | Custos, roteamento baseline e alternativas |
-| M7–M8 | jul – ago 2029 | Validação independente e ablações |
-| M9–M10 | set – out 2029 | API, SDK, interface e testes de acessibilidade |
-| M11–M12 | nov – dez 2029 | Benchmark final, documentação e release de pesquisa |
+| M1 | jan 2028 | Pesquisa, licenças, aquisição e perfilamento |
+| M2 | fev 2028 | Grafo e associação espacial auditada |
+| M3 | mar 2028 | Custos, roteamento baseline e alternativas |
+| M4 | abr 2028 | Validação independente e ablações |
+| M5 | mai 2028 | API, SDK, interface e testes de acessibilidade |
+| M6 | jun 2028 | Benchmark final, documentação e release de pesquisa |
 
 Recursos iniciais: computador local, armazenamento para snapshots e ferramentas geoespaciais em Python. Custos de auditoria,
 infraestrutura e GPU serão estimados depois do piloto; não há orçamento contratado.
 
 ## Releases
 
-### v0.1 Foundation · jan – fev 2029
+### v0.1 Foundation · jan 2028
 
 **Critério de aceite:** Fontes, licenças, snapshots com manifesto e relatório de cobertura.
 
@@ -28,7 +28,7 @@ infraestrutura e GPU serão estimados depois do piloto; não há orçamento cont
 - [ ] Snapshots datados com manifesto: URL, versão, data, SHA-256, cobertura, esquema e licença
 - [ ] Relatório de qualidade e cobertura por região e atributo
 
-### v0.2 Pedestrian Graph · mar – abr 2029
+### v0.2 Pedestrian Graph · fev 2028
 
 **Critério de aceite:** Grafo pedonal e associação espacial auditada.
 
@@ -37,7 +37,7 @@ infraestrutura e GPU serão estimados depois do piloto; não há orçamento cont
 - [ ] Índice espacial (STRtree) e camada Gold em CSR com tabela externa de atributos
 - [ ] EFE: associação observação-trecho (lado, direção, distância, categoria) e amostra auditada
 
-### v0.3 Routing · mai – jun 2029
+### v0.3 Routing · mar 2028
 
 **Critério de aceite:** Custos por perfil, roteamento baseline e alternativas.
 
@@ -46,7 +46,7 @@ infraestrutura e GPU serão estimados depois do piloto; não há orçamento cont
 - [ ] Busca multicritério com rótulos não dominados e limite epsilon (perda medida)
 - [ ] Abstenção explícita e explicação por trecho
 
-### v0.4 Validation · jul – ago 2029
+### v0.4 Validation · abr 2028
 
 **Critério de aceite:** Validação independente e ablações.
 
@@ -55,7 +55,7 @@ infraestrutura e GPU serão estimados depois do piloto; não há orçamento cont
 - [ ] E01–E03 e E05: Horizon × menor caminho × AccessMap; com/sem incerteza; fusão × fonte única; bairros não vistos
 - [ ] Ablação de incerteza, fusão e atributos de terreno
 
-### Urban Vision (condicional) · jun – out 2029
+### Urban Vision (condicional) · mar – mai 2028
 
 **Critério de aceite:** Só avança se houver imagens com licença compatível; senão é adiado sem afetar o resto.
 
@@ -64,7 +64,7 @@ infraestrutura e GPU serão estimados depois do piloto; não há orçamento cont
 - [ ] E04: detector simples × detecção/segmentação; precisão, recall, mAP e calibração
 - [ ] Detecções publicadas só como evidência candidata, com revisão humana
 
-### v0.5 Platform · set – out 2029
+### v0.5 Platform · mai 2028
 
 **Critério de aceite:** API, SDK, interface e testes de acessibilidade.
 
@@ -73,7 +73,7 @@ infraestrutura e GPU serão estimados depois do piloto; não há orçamento cont
 - [ ] Horizon Explorer: alternativas em texto, mapa como complemento, teclado e leitor de tela
 - [ ] Avaliação com WCAG 2.2 como referência, sem reivindicar conformidade antes de auditoria
 
-### v1.0 Research Release · nov – dez 2029
+### v1.0 Research Release · jun 2028
 
 **Critério de aceite:** Benchmark final, documentação e release de pesquisa.
 
@@ -82,7 +82,7 @@ infraestrutura e GPU serão estimados depois do piloto; não há orçamento cont
 - [ ] Snapshots, configurações e instruções de reprodução, respeitando licenças e privacidade
 - [ ] Camada auxiliar opcional (LLM/RAG/MCP) somente leitura, avaliada por fidelidade e abstenção
 
-## Research Sprint 01 (jan – fev 2029)
+## Research Sprint 01 (jan 2028)
 
 **Pergunta:** que proporção dos segmentos pedonais da região piloto tem evidência utilizável sobre barreiras, e qual a precisão
 da associação espacial dessas evidências?

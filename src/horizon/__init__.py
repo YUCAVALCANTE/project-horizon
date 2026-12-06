@@ -1,6 +1,6 @@
 """Project Horizon: infraestrutura aberta de roteamento pedonal adaptativo baseado em evidências de acessibilidade.
 
-Status: concepção (v0.1). Os subpacotes descrevem a responsabilidade de cada módulo; a implementação começa em janeiro de 2029.
+Status: concepção (v0.1). Os subpacotes descrevem a responsabilidade de cada módulo; a implementação começa em janeiro de 2028.
 """
 
 __version__ = "0.0.1"

@@ -1,6 +1,6 @@
 # Como contribuir
 
-O projeto está em concepção; o desenvolvimento começa em janeiro de 2029. Sugestões de literatura, fontes, perfis de mobilidade
+O projeto está em concepção; o desenvolvimento começa em janeiro de 2028. Sugestões de literatura, fontes, perfis de mobilidade
 e críticas ao método são bem-vindas desde já, por issue. Contribuições de pessoas com deficiência e de especialistas em
 acessibilidade são especialmente bem-vindas.
 

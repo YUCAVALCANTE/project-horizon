@@ -7,14 +7,14 @@ Infraestrutura aberta para modelar barreiras urbanas, calcular rotas pedonais ad
 
 <p align="center">
 <img alt="status" src="https://img.shields.io/badge/status-proposta%20de%20pesquisa-5856d6">
-<img alt="início" src="https://img.shields.io/badge/in%C3%ADcio-jan%2F2029-007aff">
-<img alt="v1.0" src="https://img.shields.io/badge/v1.0-dez%2F2029-34c759">
+<img alt="início" src="https://img.shields.io/badge/in%C3%ADcio-jan%2F2028-007aff">
+<img alt="v1.0" src="https://img.shields.io/badge/v1.0-jun%2F2028-34c759">
 <img alt="licença" src="https://img.shields.io/badge/licen%C3%A7a-Apache%202.0-8e8e93">
 </p>
 
 <p align="center"><a href="https://yucavalcante.com/project-horizon/"><b>Página do projeto</b></a> · <a href="ROADMAP.md">Roadmap</a> · <a href="ARCHITECTURE.md">Arquitetura</a> · <a href="research/proposta/Project_Horizon_v0.1.docx">Proposta técnica (v0.1)</a></p>
 
-> **Status: proposta de pesquisa (v0.1, dez/2026).** Este repositório guarda a concepção, a arquitetura e o plano. Ainda não há implementação, resultado experimental nem certificação de acessibilidade. O desenvolvimento começa em **janeiro de 2029**, depois do [Project Daedalus](https://github.com/YUCAVALCANTE/project-daedalus) (2027) e do [Project Veritas](https://github.com/YUCAVALCANTE/project-veritas) (2028).
+> **Status: proposta de pesquisa (v0.1, dez/2026).** Este repositório guarda a concepção, a arquitetura e o plano. Ainda não há implementação, resultado experimental nem certificação de acessibilidade. O desenvolvimento começa em **janeiro de 2028**, depois do [Project Daedalus](https://github.com/YUCAVALCANTE/project-daedalus) (jan–jun 2027) e do [Project Veritas](https://github.com/YUCAVALCANTE/project-veritas) (jul–dez 2027).
 
 ---
 
@@ -55,21 +55,21 @@ A matemática de cada motor está em [docs/mathematical_models/](docs/mathematic
 
 ## Roadmap e prazos
 
-Desenvolvimento individual em tempo parcial, de **janeiro a dezembro de 2029**, com especialistas e usuários na fase de validação. Cada release só fecha quando cumpre o critério de aceite; o primeiro marco é um relatório de cobertura real e um grafo piloto, **antes** de qualquer interface ou IA.
+Desenvolvimento individual em tempo parcial, de **janeiro a junho de 2028**, com especialistas e usuários na fase de validação. Cada release só fecha quando cumpre o critério de aceite; o primeiro marco é um relatório de cobertura real e um grafo piloto, **antes** de qualquer interface ou IA.
 
 | Período | Release | Critério de aceite |
 |---|---|---|
-| jan – fev 2029 | **v0.1 Foundation** | Fontes, licenças, snapshots com manifesto e relatório de cobertura |
-| mar – abr 2029 | **v0.2 Pedestrian Graph** | Grafo pedonal e associação espacial auditada |
-| mai – jun 2029 | **v0.3 Routing** | Custos por perfil, roteamento baseline e alternativas |
-| jul – ago 2029 | **v0.4 Validation** | Validação independente e ablações |
-| jun – out 2029 | **Urban Vision** *(condicional)* | Só se houver imagens com licença adequada |
-| set – out 2029 | **v0.5 Platform** | API, SDK, interface e testes de acessibilidade |
-| nov – dez 2029 | **v1.0 Research Release** | Benchmark final, documentação e release de pesquisa |
+| jan 2028 | **v0.1 Foundation** | Fontes, licenças, snapshots com manifesto e relatório de cobertura |
+| fev 2028 | **v0.2 Pedestrian Graph** | Grafo pedonal e associação espacial auditada |
+| mar 2028 | **v0.3 Routing** | Custos por perfil, roteamento baseline e alternativas |
+| abr 2028 | **v0.4 Validation** | Validação independente e ablações |
+| mar – mai 2028 | **Urban Vision** *(condicional)* | Só se houver imagens com licença adequada |
+| mai 2028 | **v0.5 Platform** | API, SDK, interface e testes de acessibilidade |
+| jun 2028 | **v1.0 Research Release** | Benchmark final, documentação e release de pesquisa |
 
 Detalhes, entregáveis e o primeiro sprint em [ROADMAP.md](ROADMAP.md). Cada release é um *milestone* no GitHub.
 
-### Primeira entrega (Research Sprint 01, jan–fev 2029)
+### Primeira entrega (Research Sprint 01, jan 2028)
 
 > Que proporção dos segmentos pedonais da região piloto tem evidência utilizável sobre barreiras, e qual a precisão da associação espacial dessas evidências?
 
