@@ -36,15 +36,15 @@ const liga = (r) => r.getAttribute('aria-pressed') === 'true';
 function desenhar() {
   const semEscada = liga(r1), verificada = liga(r2);
   const escolha = semEscada ? (verificada ? 2 : 3) : 1;
-  const cor = (n) => (n === escolha ? '#f2f3e4' : '#91c4a9');
+  const cor = (n) => (n === escolha ? '#ff8b3d' : '#6fb3b0');
   const op = (n) => (n === escolha ? 1 : 0.65), lg = (n) => (n === escolha ? 16 : 7);
   const via = (n, d, extra = '') => `<path d="${d}" fill="none" stroke="${cor(n)}" stroke-width="${lg(n)}" opacity="${op(n)}" stroke-linejoin="round" ${extra}/>`;
-  const degraus = [0, 1, 2, 3, 4, 5].map((i) => `<path d="M${296 + i * 16} 206v48" stroke="#0d392f" stroke-width="5"/>`).join('');
+  const degraus = [0, 1, 2, 3, 4, 5].map((i) => `<path d="M${296 + i * 16} 206v48" stroke="#0b3038" stroke-width="5"/>`).join('');
   $('#mapa-g').innerHTML =
     via(2, 'M60 230V80H620V230') + via(3, 'M60 230V390H250') + via(3, 'M250 390H420', 'stroke-dasharray="1 24" stroke-linecap="round"') + via(3, 'M420 390H620V230') + via(1, 'M60 230H620') +
     `<rect x="284" y="204" width="108" height="52" fill="${cor(1)}" opacity="${escolha === 1 ? 1 : 0.6}"/>${degraus}` +
-    '<circle cx="60" cy="230" r="27" fill="#f2f3e4"/><circle cx="620" cy="230" r="27" fill="#f2f3e4"/>' +
-    '<text x="60" y="237" text-anchor="middle" style="fill:#0d392f;font-weight:600">A</text><text x="620" y="237" text-anchor="middle" style="fill:#0d392f;font-weight:600">B</text>' +
+    '<circle cx="60" cy="230" r="27" fill="#fcefd6"/><circle cx="620" cy="230" r="27" fill="#fcefd6"/>' +
+    '<text x="60" y="237" text-anchor="middle" style="fill:#0b3038;font-weight:600">A</text><text x="620" y="237" text-anchor="middle" style="fill:#0b3038;font-weight:600">B</text>' +
     `<text x="340" y="52" text-anchor="middle" opacity="${escolha === 2 ? 1 : 0.8}">${L('510 m, com rampa', '510 m, with a ramp')}</text>` +
     `<text x="340" y="186" text-anchor="middle" opacity="${escolha === 1 ? 1 : 0.8}">${L('400 m, com escada', '400 m, with stairs')}</text>` +
     `<text x="340" y="436" text-anchor="middle" opacity="${escolha === 3 ? 1 : 0.8}">${L('440 m, 90 m sem vistoria', '440 m, 90 m not inspected')}</text>`;
